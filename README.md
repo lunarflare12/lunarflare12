@@ -1,30 +1,6 @@
-```
-        -::::-:-                    lunarflare12 ________________
-        :-:+=*#*#-  :-=+            OS: ...................... Gentoo, iOS
-         :---#%%**+***===           Uptime: .................. 26 лет
- .:       ::--##%*++##*+= ++=-      Host: .................... Kertner compute
-.-:        -===*+**%%#++**+*+--     IDE: ..................... Selenium, WebStorm
-:.    ::-=**+**+##%@%##*++##=-
-  .:-+**#***#+#+*%%%#%@%#+*=-       Languages.Programming: .. TypeScript, C++, Go, Kotlin
- .=*+: :-+#*#*+*#######%#**-        Languages.Computer: .... HTML, CSS, JSON, YAML, LiteX
- -##-  =:+*##+#%#**=++#%#***-       Languages.Real: ........ Polish, Russian, English, Germany
- :*=.::=-**++*##+#%%%%%%#+***-      Language-real: ......... BN (BNF)
-  -+=::=**++*#***%#%@%%@%-**=-
- .::+**#***++*==*%%%@@%%%=**=:-     - Contact ________________
-:=--++#%#*=++**=+*%%@@@%#=+++=      Email.Personal: .......... ddovguchev@gmail.com
-.:+#*++-*+++=+#=*##*#%@%+=+*-  =-   Discord: ................. lunarflare12
-:**===--+#+=+*%*++**#=+++*=#=  -*:
-=-+-*==++*###=**+::.--==++:==+=-
- -=:*++*##*+*##+**-:--++=#-  = *#
- .+==+++*==*###@%%*---=+=#*- =  +
- :=*+++#==*#%#*#%%%%=--+==*#+=: =
-:+*==-**=#%#%@@#*#*##=-++-:+*#*+-
--+-==+**++#%@%*##*****:-==-++-*=--
-. =*+==*+%%###++#@%%%%=--=*+*-=*-
- .==-==*%%*#*+#%##*#++*-: :=:+===
-.====*##+=+*#%#*+#@%=+#-:-=--:-:=-
- -=**++=*#%%*+%%%%*##*+=: :--  -=
-  -=+-+*#%#=*%%#@@#*+%+= --=-- =
- .-===+++-=###+#@##%***+- :::: +-
- ..=++-=++**=+*#+#%#+++*..:::: ++
-```
+<a href="https://github.com/lunarflare12/lunarflare12">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lunarflare12/lunarflare12/main/dark_mode.svg">
+    <img alt="lunarflare12 GitHub Profile README" src="https://raw.githubusercontent.com/lunarflare12/lunarflare12/main/light_mode.svg">
+  </picture>
+</a>
