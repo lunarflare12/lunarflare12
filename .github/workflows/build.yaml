@@ -1,0 +1,43 @@
+name: README build
+on:
+  push:
+    branches:
+      - main
+  schedule:
+    - cron: "0 4 * * *"
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Get Go
+        uses: actions/setup-go@v5
+        with:
+          go-version: "1.23"
+          cache: false
+      - name: Update README file
+        env:
+          ACCESS_TOKEN: ${{ secrets.ACCESS_TOKEN }}
+          USER_NAME: lunarflare12
+        run: go run today.go
+      - name: Commit
+        env:
+          SIGNING_KEY: ${{ secrets.SIGNING_KEY }}
+        run: |-
+          git add .
+          git diff --cached --quiet && echo "No changes to commit" && exit 0
+          install -d -m 700 "$HOME/.ssh"
+          printf '%s\n' "$SIGNING_KEY" > "$HOME/.ssh/id_ed25519_sign"
+          chmod 600 "$HOME/.ssh/id_ed25519_sign"
+          ssh-keygen -y -f "$HOME/.ssh/id_ed25519_sign" > "$HOME/.ssh/id_ed25519_sign.pub"
+          git config user.email "150943302+lunarflare12@users.noreply.github.com"
+          git config user.name "LunarFlare"
+          git config gpg.format ssh
+          git config user.signingkey "$HOME/.ssh/id_ed25519_sign.pub"
+          git commit -S -m "Updated README"
+          git push
